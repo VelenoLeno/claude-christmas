@@ -2,9 +2,8 @@
 
 A mod that decorates Claude Code in the terminal:
 
-- **A little guy above the prompt** with 20 animated winter routines: he builds a snowman, goes ice fishing, toasts marshmallows, feeds a reindeer and more. A caption in the snow says what he is up to.
-- **A cabin** with colored lights and a smoking chimney.
-- **A night postcard** in place of the welcome logo.
+- **String lights above the prompt**: one row of colored bulbs with five light shows that fade into each other: sparkle, parade, comet, two by two and waves.
+- **A small welcome scene** in place of the logo: a fir with blinking ornaments, three presents and a little guy in a Santa hat who waves.
 - **Soft snow** behind the conversation. It only shows in empty space, never over text.
 
 This is an unofficial fan project, not made by Anthropic.
@@ -29,11 +28,11 @@ In the desktop app, click + next to the prompt box, then Plugins, Add marketplac
 
 ## Good to know
 
-- Click the scene to skip to the next routine.
-- `ctrl+x ctrl+a`, or the `[-]`, hides and pauses the little guy.
-- Reduce motion in `/config` stops all the movement.
-- The background snow and the moving postcard need the fullscreen layout. Small windows get a single row of lights.
-- While it is on screen the animation uses some CPU: about 8% of one core on the Mac it was made on.
+- Click the lights to skip to the next light show.
+- `ctrl+x ctrl+a`, or the `[-]`, hides and pauses the lights.
+- The animations keep playing while the terminal is in the background. Reduce motion in `/config` stops all of them.
+- The background snow and the moving welcome scene need the fullscreen layout.
+- The animation uses some CPU: about 5% of one core on the Mac it was made on.
 
 ## Turn it off
 

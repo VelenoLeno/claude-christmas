@@ -7,7 +7,7 @@ const Card: ClientModule<null, number> = (_, surface) => {
   if (surface.state === undefined) {
     surface.setState(0)
     surface.every(200, () => {
-      if (surface.isWindowFocused && !surface.isMotionReduced) {
+      if (!surface.isMotionReduced) {
         surface.setState((surface.state ?? 0) + 0.2)
       }
     })

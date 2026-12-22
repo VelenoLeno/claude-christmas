@@ -5,11 +5,12 @@ import type { Canvas } from './canvas'
 import { draw } from './draw'
 
 const TICK_MS = 400
-const CELLS_PER_FLAKE = 85
+const CELLS_PER_FLAKE = 58
+const MAX_FLAKES = 140
 
 export const drawSnowfall = (columns: number, rows: number, t: number): Canvas => {
   const c = createCanvas(columns, rows)
-  const count = Math.min(90, Math.round((columns * rows) / CELLS_PER_FLAKE))
+  const count = Math.min(MAX_FLAKES, Math.round((columns * rows) / CELLS_PER_FLAKE))
   for (let i = 0; i < count; i += 1) {
     const isNear = i % 4 === 0
     const y = (Math.floor(t / (isNear ? 1 : 2 + (i % 2))) + Math.floor(noise(i + 5) * rows)) % rows
@@ -23,7 +24,7 @@ const Snowfall: ClientModule<{ columns: number; rows: number }, number> = ({ col
   if (surface.state === undefined) {
     surface.setState(0)
     surface.every(TICK_MS, () => {
-      if (surface.isWindowFocused && !surface.isMotionReduced) {
+      if (!surface.isMotionReduced) {
         surface.setState((surface.state ?? 0) + 1)
       }
     })

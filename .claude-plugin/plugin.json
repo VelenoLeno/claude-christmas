@@ -1,7 +1,7 @@
 {
   "name": "christmas",
-  "version": "0.3.0",
-  "description": "A little winter character with 20 animated routines above the prompt, soft snow, and a Christmas postcard on the welcome screen",
+  "version": "0.4.0",
+  "description": "A thin row of animated colored lights above the prompt, soft snow, and a small Christmas scene on the welcome screen",
   "author": { "name": "VelenoLeno" },
   "license": "MIT"
 }
